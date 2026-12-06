@@ -2,9 +2,11 @@
   <img src="https://media1.tenor.com/m/ST50nqwQZzUAAAAd/spider-man-miles-morales.gif" width="100%" alt="Miles Morales"  />
 </div> -->
 
+
 <div align="center">
-  <img src="https://media1.tenor.com/m/76FJXW78TNUAAAAd/spider-man-perfect-spiderman.gif" width="100%" alt="Miles Morales"  />
+  <img src="assets/spiderman.gif" width="100%" alt="Miles Morales"  />
 </div>
+
 
 
 

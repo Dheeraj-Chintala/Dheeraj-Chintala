@@ -1,3 +1,13 @@
+<!-- <div align="center">
+  <img src="https://media1.tenor.com/m/ST50nqwQZzUAAAAd/spider-man-miles-morales.gif" width="100%" alt="Miles Morales"  />
+</div> -->
+
+<div align="center">
+  <img src="https://media1.tenor.com/m/76FJXW78TNUAAAAd/spider-man-perfect-spiderman.gif" width="100%" alt="Miles Morales"  />
+</div>
+
+
+
 #### I’m a **full-stack web and Android App Developer** building, deploying, and dockerizing production-ready applications.
 Previously worked on Android & Flutter, now focused on **scalable backend, cloud, and DevOps**.
 
@@ -13,20 +23,21 @@ Previously worked on Android & Flutter, now focused on **scalable backend, cloud
     <td valign="top">
       <h3> Open to Work On</h3>
       <ul>
-        <li>Full-stack / Backend roles</li>
-        <li>Cloud / DevOps internships</li>
+        <li>FreeLancing</li>
         <li>Open-source collaborations</li>
-        <li>Projects involving APIs, deployment & system design</li>
       </ul>
     </td>
   </tr>
 </table>
+
 
 ###  Connect with Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=vercel&logoColor=white)](https://dheerajkumar.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dheeraj-kumar-a34066250)
 [![Email](https://img.shields.io/badge/Email-4B5563?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dheerajch153@gmail.com)
+
+
 
 
 
